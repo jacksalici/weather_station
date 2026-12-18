@@ -98,7 +98,7 @@ var daily_query = ref({
           "0000000000": "0.0",
         },
       },
-      hourly: {
+      "1_hour": {
         unit: "mm",
         list: {
           "0000000000": "0.0",
@@ -184,7 +184,7 @@ var istant_query = ref({
       rain_rate: { time: " ", unit: " ", value: "0" },
       daily: { time: " ", unit: " ", value: "0" },
       event: { time: " ", unit: " ", value: "0" },
-      hourly: { time: " ", unit: " ", value: "0" },
+      "1_hour": { time: " ", unit: " ", value: "0" },
       weekly: { time: " ", unit: " ", value: "0" },
       monthly: { time: " ", unit: " ", value: "0" },
       yearly: { time: " ", unit: " ", value: "0" },
@@ -281,8 +281,8 @@ watchEffect(async () => {
           unit="mm/h"
           :description="
             'in the last 5 min. <br /> Hourly: ' +
-            istant_query.data.rainfall.hourly.value +
-            istant_query.data.rainfall.hourly.unit +
+            istant_query.data.rainfall['1_hour'].value +
+            istant_query.data.rainfall['1_hour'].unit +
             '<br /> Daily: ' +
             istant_query.data.rainfall.daily.value +
             istant_query.data.rainfall.daily.unit
